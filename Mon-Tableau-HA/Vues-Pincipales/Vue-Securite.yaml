@@ -1,0 +1,134 @@
+title: Sécurité
+path: Vue-Securites
+icon: mdi:shield-home-outline
+subview: false
+type: sections
+max_columns: 2
+cards: []
+sections:
+  - type: grid
+    cards:
+      - type: heading
+        heading_style: title
+        grid_options:
+          columns: full
+          rows: 0.5
+        heading: Caméras Extérieures
+
+      - type: custom:alarm-card
+        entity: alarm_control_panel.blink_ca_exterieures
+        title: Extérieure
+        card_mod:
+          style: |
+            ha-card {
+              box-shadow: var(--couleur_ombre) !important;
+             }
+        
+      - type: heading
+        heading_style: title
+        grid_options:
+          columns: full
+          rows: 0.5
+        heading: Caméras Intérieures
+    
+      - type: custom:alarm-card
+        entity: alarm_control_panel.blink_ca_interieures
+        title: Intérieure
+        card_mod:
+          style: |
+            ha-card {
+              box-shadow: var(--couleur_ombre) !important;
+             }
+        
+      - type: heading
+        heading_style: title
+        grid_options:
+          columns: full
+          rows: 0.5
+        heading: Porte avant
+    
+      - type: custom:smartlock-card
+        entity: lock.porte_d_entree
+        show_details: false
+        show_settings: false
+        show_activity: false
+        card_mod:
+          style: |
+            ha-card {
+              box-shadow: var(--couleur_ombre) !important;
+             }
+
+  - type: grid
+    cards:
+    
+      - type: heading
+        heading_style: title
+        grid_options:
+          columns: full
+          rows: 0.5
+        heading: Mouvements
+
+      - type: custom:home-camera-card
+        columns: 3
+        cameras:
+          - camera.camera_salon
+          - camera.camera_cuisine
+          - camera.camera_sous_sol
+          - camera.camera_avant
+          - camera.camera_arriere
+          - camera.camera_allee
+        card_mod:
+          style: |
+            ha-card {
+              box-shadow: var(--couleur_ombre) !important;
+             }
+        grid_options:
+          columns: 12
+          rows: auto
+          
+      - type: heading
+        heading_style: title
+        grid_options:
+          columns: full
+          rows: 0.5
+        heading: Alerte Amber
+          
+      - type: alert
+        entity: binary_sensor.actualites_canada_alerte_amber
+        clear_color: green
+        alert_color: pink
+        pulse: true
+        grid_options:
+          rows: auto
+          columns: 12
+        tap_action:
+          action: none
+        card_mod:
+          style: |
+            ha-card {
+              box-shadow: var(--couleur_ombre) !important;
+             }
+ 
+      - type: heading
+        heading_style: title
+        grid_options:
+          columns: full
+          rows: 0.5
+        heading: Fuites
+
+      - type: custom:appliance-leak-detector-card
+        model: puck
+        entity_leak:
+           - sensor.neviweb130_sensor_fuites_laveuse
+           - sensor.neviweb130_sensor_fuites_salle_de_bain
+           - sensor.neviweb130_sensor_fuites_reservoir_eau_chaude
+           - sensor.neviweb130_sensor_fuites_salle_deau
+           - sensor.neviweb130_sensor_fuites_lave_vaiselles
+        card_mod:
+          style: |
+            ha-card {
+              box-shadow: var(--couleur_ombre) !important;
+             }
+        grid_options:
+          columns: 12
+          rows: 3

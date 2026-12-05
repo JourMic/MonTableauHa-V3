@@ -1,0 +1,48 @@
+title: Lumières
+path: Sous-Vue-Lumieres
+icon: mdi:floor-lamp
+subview: true
+type: sections
+max_columns: 2
+cards: []
+sections:
+  - type: grid
+    cards:
+      - type: custom:lumieres-card
+        show_off: false
+        language: fr
+        icon: mdi:lamps
+        show_scenes: false
+        layout: buttons
+        show_header: true
+        exclude:
+          - light.chambre_des_maitres
+          - light.lampe_lecture
+          - light.familiale_2
+          - light.echangeur
+          - light.exterieure_avant_groupe_de_lumieres
+          - light.lampadaire_groupe_de_lumieres
+          - light.lampe_de_chevets_groupe_de_lumieres
+          - light.galerie_avant_groupe_de_lumieres
+          - light.lampes_salon_groupe_de_lumieres
+          - light.salle_familiale_groupe_de_lumieres
+          - light.salle_de_bain_2
+          - light.salle_familiale_2
+          - light.neviweb130_light_dm2500zb
+          - light.salon
+          - light.govee_tele_segment_001
+          - light.govee_tele_segment_002
+          - light.govee_tele_segment_003
+          - light.govee_tele_segment_004
+          - light.govee_tele_segment_005
+          - light.govee_tele_segment_006
+          - light.govee_tele_segment_007
+          - light.govee_tele_segment_008
+          - light.govee_tele_segment_009
+          - light.govee_tele_segment_010
+          - light.govee_tele_segment_011
+          - light.govee_tele_segment_012
+          - light.govee_tele_segment_013
+          - light.govee_tele_segment_014
+          - light.govee_tele_segment_015
+    column_span: 2

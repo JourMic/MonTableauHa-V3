@@ -1,0 +1,36 @@
+title: Personne Michel
+path: Sous-Vue-Personne-Michel
+icon: mdi:account
+subview: true
+type: sections
+max_columns: 2
+cards: []
+sections:
+
+  - type: grid
+    cards:
+      - type: heading
+        icon: mdi:account-settings
+        heading: Personne
+        heading_style: title
+        grid_options:
+          rows: 0.4
+          columns: 6
+          
+      - type: custom:tracker-iphone-card
+        person: person.nasdemichel
+        theme: ha
+        
+  - type: grid
+    cards:
+      - type: heading
+        heading_style: title
+        heading: Carte
+        icon: mdi:map
+      - type: map
+        entities:
+          - entity: device_tracker.life360_michel
+        theme_mode: auto
+        grid_options:
+          columns: 12
+          rows: 8.5

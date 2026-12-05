@@ -1,0 +1,34 @@
+title: Personne Brigitte
+path: Sous-Vue-Personne-Brigitte
+icon: mdi:account
+subview: true
+type: sections
+max_columns: 2
+cards: []
+sections:
+  - type: grid
+    cards:
+     
+      - type: heading
+        heading_style: title
+        heading: Personne
+        icon: mdi:account
+        
+      - type: custom:tracker-card
+        person: person.brigitte
+        
+  - type: grid
+    cards:
+    
+      - type: heading
+        heading_style: title
+        heading: Carte
+        icon: mdi:map
+        
+      - type: map
+        entities:
+          - entity: person.brigitte
+        theme_mode: auto
+        grid_options:
+          columns: 12
+          rows: 10

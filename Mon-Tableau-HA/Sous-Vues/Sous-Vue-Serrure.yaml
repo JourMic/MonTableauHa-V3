@@ -1,0 +1,13 @@
+title: Serrure
+path: Sous-Vue-Serrure
+icon: mdi:home-lightning-bolt-outline
+subview: true
+type: sections
+max_columns: 3
+cards: []
+sections:
+  - type: grid
+    cards:
+      - type: custom:smartlock-card
+        entity: lock.porte_d_entree
+        collapsed: []

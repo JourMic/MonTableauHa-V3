@@ -1,0 +1,20 @@
+title: Collectes
+path: Sous-Vue-Collectes
+icon: mdi:home-lightning-bolt-outline
+subview: true
+type: sections
+max_columns: 3
+cards: []
+sections:
+  - type: grid
+    cards:
+      - type: custom:waste-card
+        type_names: category
+        entities:
+          - calendar.exterieure_collecte_shawinigan_matieres_compostables
+          - calendar.exterieure_collecte_shawinigan_matieres_recyclables
+          - calendar.exterieure_collecte_shawinigan_ordures
+        colors:
+          garbage: "#606060"
+          recycling: "#1565c0"
+          organic: "#8d6e63"

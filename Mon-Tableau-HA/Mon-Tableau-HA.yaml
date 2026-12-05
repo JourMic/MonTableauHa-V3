@@ -1,0 +1,45 @@
+# Templates
+
+decluttering_templates: !include Templates/decluttering-templates.yaml
+
+# Tableau de bord
+
+title: Mon Tableau HA
+
+views:
+  # Vues principales
+
+  - !include Vues-Pincipales/Vue-Principale.yaml
+  - !include Vues-Pincipales/Vue-Eclairages.yaml
+  - !include Vues-Pincipales/Vue-Chauffage.yaml
+  - !include Vues-Pincipales/Vue-Securite.yaml
+  - !include Vues-Pincipales/Vue-Conditions.yaml
+
+  # Vues
+
+  - !include Vues/Vue-Hydro-Quebec-Maison.yaml
+  - !include Vues/Vue-Meteo.yaml
+  - !include Vues/Vue-IQA-Ciel.yaml
+  - !include Vues/Vue-Informations.yaml
+  - !include Vues/Vue-Statut.yaml
+  - !include Vues/Vue-Systeme.yaml
+  - !include Vues/Vue-Formule-1.yaml
+
+  # Sous Vues
+
+  - !include Sous-Vues/Sous-Vue-Defis.yaml
+  - !include Sous-Vues/Sous-Vue-Hydro-Quebec.yaml
+  - !include Sous-Vues/Sous-Vue-Consommation-Maison.yaml
+  - !include Sous-Vues/Sous-Vue-Pluie.yaml
+  - !include Sous-Vues/Sous-Vue-Pannes-En-Cours.yaml
+  - !include Sous-Vues/Sous-Vue-Prix-Essence.yaml
+  - !include Sous-Vues/Sous-Vue-Personne-Brigitte.yaml
+  - !include Sous-Vues/Sous-Vue-Personne-Claude.yaml
+  - !include Sous-Vues/Sous-Vue-Personne-Valerie.yaml
+  - !include Sous-Vues/Sous-Vue-Personne-Michel.yaml
+  - !include Sous-Vues/Sous-Vue-Mise-A-jour.yaml
+  - !include Sous-Vues/Sous-Vue-Lumieres.yaml
+  - !include Sous-Vues/Sous-Vue-Collectes.yaml
+  - !include Sous-Vues/Sous-Vue-Serrure.yaml
+  - !include Sous-Vues/Sous-Vue-Historiques-Temperatures.yaml
+

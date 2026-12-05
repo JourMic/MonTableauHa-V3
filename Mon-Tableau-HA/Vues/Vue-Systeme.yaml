@@ -1,0 +1,46 @@
+title: Système
+path: Vue-Systeme
+icon: mdi:server-network-outline
+subview: false
+type: sections
+dense_section_placement: true
+max_columns: 3
+cards: []
+sections:
+
+  - type: grid
+    cards:
+
+      - type: custom:nas-card
+        title: Nas Assustor
+        show_wake: true
+        card_mod:
+          style: |
+            ha-card {
+              box-shadow: var(--couleur_ombre);
+            }
+
+  - type: grid
+    cards:
+ 
+      - type: custom:serveur-ha-card
+        title: Serveur HA
+        subtitle: Serveur Home Assistant
+        icon: mdi:raspberry-pi
+        net_max: 100
+        cpu_warn: 70
+        cpu_alert: 90
+        temp_warn: 60
+        temp_alert: 75
+        ram_warn: 75
+        ram_alert: 90
+        disk_warn: 75
+        disk_alert: 90
+        show_backup: false
+        show_fan: false
+        card_mod:
+          style: |
+            ha-card {
+              box-shadow: var(--couleur_ombre);
+            }
+ 

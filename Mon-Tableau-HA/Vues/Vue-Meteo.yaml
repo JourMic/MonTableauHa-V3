@@ -1,0 +1,79 @@
+title: Météo
+path: Vue-Meteos
+icon: mdi:weather-partly-snowy-rainy
+subview: false
+type: sections
+max_columns: 2
+cards: []
+sections:
+  - type: grid
+    cards:
+    
+      - type: heading
+        icon: mdi:lightning-bolt-outline
+        heading_style: title
+        heading: Environnement Canada
+        grid_options:
+          columns: full
+          rows: 0.3
+ 
+      - type: custom:meteo-canada-card
+        title: Météo
+        show_details: false
+        show_sky: false
+        show_hourly: false
+        card_mod:
+          style: |
+            ha-card {
+              box-shadow: var(--couleur_ombre);
+            }
+        grid_options:
+          columns: 12
+          rows: auto
+
+  - type: grid
+    cards:
+    
+      - type: heading
+        icon: mdi:weather-pouring
+        heading_style: title
+        heading: Pluie
+        grid_options:
+          columns: full
+          rows: 0.3
+
+      - type: custom:rain-card
+        entity: weather.pirateweather
+        location: Shawinigan
+        card_mod:
+          style: |
+            ha-card {
+              box-shadow: var(--couleur_ombre);
+            }
+        grid_options:
+          columns: full
+          rows: auto
+            
+      - type: heading
+        icon: mdi:weather-cloudy-arrow-right
+        heading_style: title
+        heading: Conditions
+        grid_options:
+          columns: full
+          rows: 0.8
+
+      - type: custom:meteo-ciel-card
+        title: Vent - Pression - Index UV
+        show_temperatures: false
+        show_rain: false
+        show_uv: false
+        entity: weather.forecast_shawinigan_sud
+        wind_speed: sensor.st_00032986_vitesse_du_vent
+        pressure: sensor.shawinigan_sud_sensors_sea_level_pressure
+        card_mod:
+          style: |
+            ha-card {
+              box-shadow: var(--couleur_ombre);
+            }
+
+

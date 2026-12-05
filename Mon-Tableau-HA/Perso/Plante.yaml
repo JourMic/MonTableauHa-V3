@@ -1,0 +1,36 @@
+      - type: heading
+        heading_style: title
+        icon: mdi:flower
+        heading: Plante Lis de la paix
+        badges:
+          - type: entity
+            show_state: true
+            show_icon: true
+            entity: sensor.lis_de_la_paix_jeton_restant
+            icon: mdi:arrow-collapse-up
+        grid_options:
+          columns: full
+          rows: 0.4
+
+      - type: custom:better-miflora-card
+        image: images/Lis_de_la_paix.png
+        min_moisture: 15
+        max_moisture: 60
+        min_temperature: 12
+        entities:
+          - entity: sensor.lis_de_la_paix_humidite
+            type: Humidité
+          - entity: sensor.lis_de_la_paix_luminosite
+            type: Éclairage
+          - entity: sensor.lis_de_la_paix_temperature
+            type: Température
+          - entity: sensor.lis_de_la_paix_batterie
+            type: Pile
+        grid_options:
+          columns: full
+          rows: auto
+        card_mod:
+          style: |
+            ha-card {
+                box-shadow: var(--couleur_ombre) !important;
+            }

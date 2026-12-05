@@ -1,0 +1,65 @@
+title: Statut
+path: Vue-Statuts
+icon: mdi:percent-circle-outline
+subview: false
+type: sections
+max_columns: 2
+cards: []
+sections:
+  - type: grid
+    cards:
+    
+      - type: heading
+        icon: mdi:speedometer
+        heading_style: title
+        heading: Téléversement - téléchargement 
+        grid_options:
+          columns: full
+          rows: 0.5
+    
+      - type: custom:speedtest-card
+        show_stats: false
+        card_mod:
+          style: |
+            ha-card {
+                box-shadow: var(--couleur_ombre) !important;
+            }
+          
+  - type: grid
+    cards:
+    
+      - type: heading
+        icon: mdi:printer-outline
+        heading_style: title
+        heading: Imprimante
+        grid_options:
+          columns: full
+          rows: 0.5
+    
+      - type: custom:printer-card
+        device_id: 363f7d490ca464a556bdb120497165f8
+        name: Canon Pro-100
+        card_mod:
+          style: |
+            ha-card {
+                box-shadow: var(--couleur_ombre) !important;
+            }
+            
+badges:
+  - type: entity
+    show_name: true
+    show_state: true
+    show_icon: true
+    entity: sensor.caa_prix_essence_shawinigan_aujourd_hui
+    name: Essence
+    tap_action:
+      action: navigate
+      navigation_path: /tableau-ha/Sous-Vue-Prix-Essence
+
+  - type: entity
+    show_name: true
+    show_state: true
+    show_icon: true
+    entity: sensor.shawinigan_sud_sensors_voltage
+    name: Pile Tempest
+    tap_action: none

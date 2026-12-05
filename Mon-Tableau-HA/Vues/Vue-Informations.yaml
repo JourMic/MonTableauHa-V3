@@ -1,0 +1,121 @@
+title: Informations
+path: Vue-Informations
+icon: mdi:information-slab-circle-outline
+subview: false
+type: sections
+max_columns: 2
+cards: []
+sections:
+      - type: grid
+        cards:
+        
+          - type: heading
+            icon: mdi:backup-restore
+            heading_style: title
+            heading: Copies de sécuritées
+            grid_options:
+              columns: full
+              rows: 0.5
+ 
+          - type: custom:backup-card
+            card_mod:
+              style: |
+                ha-card {
+                    box-shadow: var(--couleur_ombre) !important;
+                }
+          
+          - type: heading
+            icon: mdi:monitor-cellphone-star
+            heading_style: title
+            heading: Appareils en charge
+            grid_options:
+              columns: full
+              rows: 1.3
+ 
+          - type: custom:device-card
+            exclude:
+              - d967544dbeeacd7c29b82abe97c186da
+            card_mod:
+              style: |
+                ha-card {
+                    box-shadow: var(--couleur_ombre) !important;
+                }
+ 
+      - type: grid
+        cards:
+        
+          - type: heading
+            icon: mdi:flower
+            heading_style: title
+            heading: États du Lis de La Paix
+            grid_options:
+              columns: full
+              rows: 0.5
+ 
+          - type: custom:better-miflora-card
+            image: images/Lis_de_la_paix.png
+            min_moisture: 15
+            max_moisture: 60
+            min_temperature: 12
+            entities:
+              - entity: sensor.salle_a_manger_testeur_lis_de_la_paix_humidite_du_sol
+                type: Humidité
+              - entity: sensor.salle_a_manger_testeur_lis_de_la_paix_temperature
+                type: Température
+              - entity: sensor.salle_a_manger_testeur_lis_de_la_paix_batterie
+                type: Pile
+            grid_options:
+              columns: full
+              rows: auto
+            card_mod:
+              style: |
+                ha-card {
+                    box-shadow: var(--couleur_ombre) !important;
+                }
+                
+          - type: heading
+            icon: mdi:cellphone-link
+            heading_style: title
+            heading: Home Assistant
+            grid_options:
+              columns: full
+              rows: 0.5
+ 
+          - type: custom:cloud-card
+            show_buttons: false
+            hide_url: true
+            show_services: false 
+            title: Nuage Home Assistant
+            card_mod:
+              style: |
+                ha-card {
+                    box-shadow: var(--couleur_ombre) !important;
+                }
+                
+          - type: heading
+            icon: mdi:battery-alert-variant
+            heading_style: title
+            heading: Piles
+            grid_options:
+              columns: full
+              rows: 0.5
+ 
+          - title: États des Piles
+            icon: mdi:battery-charging-10
+            icon_color: 'yellow'
+            source: all
+            warn: 30
+            alert: 15
+            lqi_warn: 50
+            silent_hours: 25
+            exclude: []
+            expanded: false
+            theme: v2
+            type: custom:serveur-ha-zigbee-card
+            card_mod:
+              style: |
+                ha-card {
+                    box-shadow: var(--couleur_ombre) !important;
+                }
+
+                

@@ -1,0 +1,25 @@
+
+
+
+      - type: custom:calendar-tasks-card
+        calendars:
+          - calendar.agenda_de_michel
+          - calendar.sports_de_michel
+          - calendar.anniversaires_de_michel
+          - calendar.anniversaires
+          - calendar.jours_feries_de_michel
+        todos:
+          - todo.mes_taches
+        title: Agenda de Michel
+        event_progress: line
+        show_current_date: true
+        show_view_switch: true
+        show_add_event: false
+        show_collapse_button: false
+        days: 30
+        allow_complete: true
+        limit_events_visible: true
+        max_events_visible: 2
+        background_image: /local/images/Star_trek.png
+        background_overlay: 0.6
+        compact_mode: true

@@ -1,0 +1,106 @@
+title: Chauffage
+path: Vue-Chauffages
+icon: mdi:radiator
+subview: false
+type: sections
+max_columns: 2
+cards: []
+sections:
+  - type: grid
+    cards:
+    
+      - type: heading
+        icon: mdi:floor-plan
+        heading_style: title
+        heading: Conditions par pièces
+        grid_options:
+          columns: full
+          rows: 0.3
+
+      - type: custom:decluttering-card-plus
+        template: climate
+        variables:
+          climate_name: "Salon"
+          climate_temperature: "sensor.maison_temperature"
+          climate_humidity: "sensor.maison_humidite"
+        grid_options:
+          columns: 6
+          rows: 2.4
+          
+      - type: custom:decluttering-card-plus
+        template: climate
+        variables:
+          climate_name: "Sous-Sol"
+          climate_temperature: "sensor.maison_sous_sol_temperature"
+          climate_humidity: "sensor.maison_sous_sol_humidite"
+        grid_options:
+          columns: 6
+          rows: 2.4
+
+  - type: grid
+    cards:
+    
+      - type: heading
+        icon: mdi:floor-plan
+        heading_style: title
+        heading: Conditions par pièces
+        grid_options:
+          columns: full
+          rows: 0.3
+
+      - type: custom:decluttering-card-plus
+        template: climate
+        variables:
+          climate_name: "Chambre des maîtres"
+          climate_temperature: "sensor.maison_chambre_des_maitres_temperature"
+          climate_humidity: "sensor.maison_chambre_des_maitres_humidite"
+        grid_options:
+          columns: 6
+          rows: 2.4
+          
+      - type: custom:decluttering-card-plus
+        template: climate
+        variables:
+          climate_name: "Bureau"
+          climate_temperature: "sensor.maison_bureau_temperature"
+          climate_humidity: "sensor.maison_bureau_humidite"
+        grid_options:
+          columns: 6
+          rows: 2.4
+
+  - type: grid
+    cards:
+
+      - type: heading
+        icon: mdi:radiator-disabled
+        heading_style: title
+        heading: Chauffage
+        grid_options:
+          columns: full
+          rows: 0.3
+
+# Affichages pour les tablettes
+
+      - type: custom:decluttering-card-plus
+        template: chauffages
+        grid_options:
+          rows: auto
+          columns: 24
+        visibility:
+          - condition: screen
+            media_query: '(min-width: 768px)'
+
+# Affichages pour les téléphones
+
+      - type: custom:decluttering-card-plus
+        template: chauffages
+        variables:
+          chauffages_columns: 2
+        grid_options:
+          rows: auto
+          columns: 24
+        visibility:
+          - condition: screen
+            media_query: '(min-width: 0px) and (max-width: 767px)'
+    column_span: 2
+
